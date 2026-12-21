@@ -24,16 +24,15 @@ We applied the code shown in the toolkit's two training notebooks ("Getting star
 
 ## Where things stand
 
-The dataset holds about 357,000 observations. About 95,000 currently have usable coordinates and exact planting and harvest dates, which gives 9,159 distinct site-seasons.
+The full extraction is done and released as version 0.1 (DOI [10.5281/zenodo.25372505](https://doi.org/10.5281/zenodo.25372505)).
 
-A spread-out subset of 131 site-seasons has been processed: 56 crops in 26 countries, linking climate to about 1,460 observations. All 131 ran successfully and passed the pipeline's hand-off check. Each took about 40 to 60 seconds.
+The dataset holds 357,270 observations. Of the 9,097 site-seasons with usable coordinates and exact planting and harvest dates, 9,096 are linked to season climate. They cover 94,844 observations from 207 studies and datasets (164 ERA, 43 Carob), at 2,097 sites in 59 countries and across 56 crops. The linked data pass the pipeline's hand-off check.
 
-The full set is planned as a single batch run once two date rules are agreed:
+One eligible site-season is left out: a recorded wheat season in Ethiopia of 509 days, where the harvest year is probably off by one. It affects 12 rows and stays out until the source dates are corrected ([issue #7](https://github.com/CGIAR-Sustainable-Farming/era-carob/issues/7)).
 
-- how to treat dates that are reported to the month only;
-- how to treat seasons that cross a calendar year.
+Observations without exact planting and harvest dates are not yet linked to season climate. Distinguishing reported from estimated trial seasons is planned for the next release ([issue #17](https://github.com/CGIAR-Sustainable-Farming/era-carob/issues/17)).
 
-Settling both would add a substantial number of ERA studies.
+An earlier pilot of 131 site-seasons, before the full run, gave the timing estimate of about 40 to 60 seconds per site-season.
 
 ## Feedback to the toolkit team
 
